@@ -1,0 +1,20 @@
+# 压缩包
+*.zip
+
+# 封面大图
+wechat-covers/
+
+# 依赖
+node_modules/
+
+# 系统文件
+.DS_Store
+
+# 临时草稿
+*.tmp
+*.bak
+*~
+draft/
+drafts/
+*-draft*.md
+
